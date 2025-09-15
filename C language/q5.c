@@ -9,6 +9,6 @@ for (int i = 1; i <= n; i++) {int a=1;
      printf("%C",ch);
     a++;
   }
-printf("\n");
+printf("\n");}
  return 0;
 }
